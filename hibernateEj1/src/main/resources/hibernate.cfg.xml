@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+
+<hibernate-configuration>
+    <session-factory>
+
+        <!-- Configuración de conexión -->
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        
+         <!-- nombre de mi base de datos -->
+        <property name="hibernate.connection.url">
+            jdbc:mysql://localhost:3306/eltiempobd?createDatabaseIfNotExist=true&amp;useSSL=false&amp;serverTimezone=UTC
+        </property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password"></property>
+
+        <!-- Dialecto para MySQL -->
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
+
+        <!-- Mostrar SQL en consola -->
+        <property name="show_sql">true</property>
+        <property name="format_sql">true</property>
+
+        <!-- Actualizar el esquema automáticamente -->
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <!-- Registrar las entidades -->
+      <mapping class="modelo.entity.Empresa" />
+      <mapping class="modelo.entity.Empleados" />
+      <mapping class="modelo.entity.Credenciales" />
+
+    </session-factory>
+</hibernate-configuration>
