@@ -1,4 +1,4 @@
-package modelo.entity;
+package AppTiempo.modelo.entity;
 
 import java.io.Serializable;
 import java.util.HashSet;
@@ -8,14 +8,12 @@ import jakarta.persistence.CascadeType;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.FetchType;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.OneToMany;
 import jakarta.persistence.Table;
 
 @Entity
-@Table(name = "PROVINCIAS")
+@Table(name = "provincias")
 public class Provincias implements Serializable {
 
 	/**
@@ -24,7 +22,6 @@ public class Provincias implements Serializable {
 	private static final long serialVersionUID = 5806432900452491169L;
 	
 	@Id
-	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	@Column(name = "ID_PROVINCIA")
 	private int idProvincia;
 

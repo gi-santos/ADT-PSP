@@ -1,4 +1,4 @@
-package modelo.entity;
+package AppTiempo.modelo.entity;
 
 import java.io.Serializable;
 import java.util.HashSet;
@@ -24,7 +24,6 @@ public class CentrosMeteorologicos implements Serializable{
 	private static final long serialVersionUID = 8291937722269519361L;
 	
 	@Id
-	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	@Column(name = "ID_CENTRO_MET")
 	private Integer idCentroMet;
 	
@@ -34,7 +33,7 @@ public class CentrosMeteorologicos implements Serializable{
 	
 	@OneToMany   // Relación muchos a uno
     @JoinColumn(name = "ID_CENTRO_MET")  // Clave foránea en la tabla usuario
-	private Set medicionesCentroMets = new HashSet(0);
+	private Set<MedicionesCentroMet> medicionesCentroMets = new HashSet<>(0);
 	
 	
 	private String nombre;
@@ -49,7 +48,7 @@ public class CentrosMeteorologicos implements Serializable{
 	}
 
 	public CentrosMeteorologicos(Municipios municipios, String nombre, String direccion, Double latitud,
-			Double longitud, String url, String hash, Set medicionesCentroMets) {
+			Double longitud, String url, String hash, Set<MedicionesCentroMet> medicionesCentroMets) {
 		this.municipios = municipios;
 		this.nombre = nombre;
 		this.direccion = direccion;
@@ -124,11 +123,11 @@ public class CentrosMeteorologicos implements Serializable{
 		this.hash = hash;
 	}
 
-	public Set getMedicionesCentroMets() {
+	public Set<MedicionesCentroMet> getMedicionesCentroMets() {
 		return this.medicionesCentroMets;
 	}
 
-	public void setMedicionesCentroMets(Set medicionesCentroMets) {
+	public void setMedicionesCentroMets(Set<MedicionesCentroMet> medicionesCentroMets) {
 		this.medicionesCentroMets = medicionesCentroMets;
 	}
 

@@ -1,12 +1,10 @@
-package modelo.entity;
+package AppTiempo.modelo.entity;
 
 import java.io.Serializable;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.FetchType;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
@@ -23,12 +21,11 @@ public class MedicionesCentroMet implements Serializable{
 	private static final long serialVersionUID = -5248118433906744073L;
 	
 	@Id
-	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	@Column(name = "ID_CENTRO_MET")
 	private MedicionesCentroMetId id;
 	
     @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "ID_CENTRO_MET", nullable = false)
+    @JoinColumn(name = "ID_CENTRO_MET", nullable = false, insertable = false, updatable = false)
 	private CentrosMeteorologicos centrosMeteorologicos;
 	
 	private Integer dirViento;

@@ -1,31 +1,31 @@
-package modelo.dao;
+package AppTiempo.modelo.dao;
 
 import java.util.List;
 
-import modelo.entity.MunicipiosEspaciosNat;
+import AppTiempo.modelo.entity.Municipios;
 
-public class MunicipiosEspaciosNatDao extends DaoAbstract<MunicipiosEspaciosNat>{
+public class MunicipiosDao extends DaoAbstract <Municipios>{
 
 	@Override
-	public List<MunicipiosEspaciosNat> getAll() {
+	public List<Municipios> getAll() {
 		// TODO Auto-generated method stub
 		return null;
 	}
 
 	@Override
-	public MunicipiosEspaciosNat get(int id) {
+	public Municipios get(int id) {
 		// TODO Auto-generated method stub
 		return null;
 	}
 
 	@Override
-	public void insert(MunicipiosEspaciosNat i) {
+	public void insert(Municipios i) {
 		// TODO Auto-generated method stub
 		
 	}
 
 	@Override
-	public void updateDetached(MunicipiosEspaciosNat i) {
+	public void updateDetached(Municipios i) {
 		// TODO Auto-generated method stub
 		
 	}
@@ -37,7 +37,7 @@ public class MunicipiosEspaciosNatDao extends DaoAbstract<MunicipiosEspaciosNat>
 	}
 
 	@Override
-	public void deleteDetached(MunicipiosEspaciosNat i) {
+	public void deleteDetached(Municipios i) {
 		// TODO Auto-generated method stub
 		
 	}
@@ -48,4 +48,5 @@ public class MunicipiosEspaciosNatDao extends DaoAbstract<MunicipiosEspaciosNat>
 		
 	}
 
+	
 }

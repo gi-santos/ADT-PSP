@@ -1,8 +1,15 @@
-package modelo.entity;
+package AppTiempo.modelo.entity;
 
 import java.io.Serializable;
 import java.sql.Date;
 import java.sql.Time;
+
+import jakarta.persistence.Column;
+import jakarta.persistence.Embeddable;
+
+
+
+@Embeddable
 
 public class MedicionesCentroMetId implements Serializable{
 
@@ -12,10 +19,14 @@ public class MedicionesCentroMetId implements Serializable{
 	private static final long serialVersionUID = -8968698598957043138L;
 	
 	
+	@Column(name = "FECHA")
 	private Date fecha;
+	
+	@Column(name = "HORA")
 	private Time hora;
+	
+	@Column(name = "ID_CENTRO_MET")
 	private int idCentroMet;
-
 	public MedicionesCentroMetId() {
 	}
 

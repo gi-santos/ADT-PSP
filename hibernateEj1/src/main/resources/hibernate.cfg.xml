@@ -1,5 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+        
 <hibernate-configuration>
     <session-factory>
 
@@ -8,7 +12,7 @@
         
          <!-- nombre de mi base de datos -->
         <property name="hibernate.connection.url">
-            jdbc:mysql://localhost:3306/eltiempobd?createDatabaseIfNotExist=true&amp;useSSL=false&amp;serverTimezone=UTC
+            jdbc:mysql://localhost:3307/eltiempobd?createDatabaseIfNotExist=true&amp;useSSL=false&amp;serverTimezone=UTC
         </property>
         <property name="hibernate.connection.username">root</property>
         <property name="hibernate.connection.password"></property>
@@ -24,9 +28,15 @@
         <property name="hibernate.hbm2ddl.auto">update</property>
 
         <!-- Registrar las entidades -->
-      <mapping class="modelo.entity.Empresa" />
-      <mapping class="modelo.entity.Empleados" />
-      <mapping class="modelo.entity.Credenciales" />
+      <mapping class="AppTiempo.modelo.entity.Provincias" />
+      <mapping class="AppTiempo.modelo.entity.Municipios"/>
+      <mapping class="AppTiempo.modelo.entity.CentrosMeteorologicos"/>
+      <mapping class="AppTiempo.modelo.entity.EspaciosNaturales"/>
+      <mapping class="AppTiempo.modelo.entity.MedicionesCentroMet"/>
+      <mapping class="AppTiempo.modelo.entity.MedicionesCentroMetId"/>
+      <mapping class="AppTiempo.modelo.entity.MunicipiosEspaciosNat"/>
+      <mapping class="AppTiempo.modelo.entity.MunicipiosEspaciosNatId"/>
+
 
     </session-factory>
 </hibernate-configuration>

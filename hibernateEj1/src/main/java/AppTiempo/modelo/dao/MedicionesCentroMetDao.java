@@ -1,8 +1,8 @@
-package modelo.dao;
+package AppTiempo.modelo.dao;
 
 import java.util.List;
 
-import modelo.entity.MedicionesCentroMet;
+import AppTiempo.modelo.entity.MedicionesCentroMet;
 
 public class MedicionesCentroMetDao extends DaoAbstract<MedicionesCentroMet>{
 

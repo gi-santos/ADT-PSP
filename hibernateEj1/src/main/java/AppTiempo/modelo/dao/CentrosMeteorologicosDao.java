@@ -1,31 +1,31 @@
-package modelo.dao;
+package AppTiempo.modelo.dao;
 
 import java.util.List;
 
-import modelo.entity.Municipios;
+import AppTiempo.modelo.entity.CentrosMeteorologicos;
 
-public class MunicipiosDao extends DaoAbstract <Municipios>{
+public class CentrosMeteorologicosDao extends DaoAbstract <CentrosMeteorologicos> {
 
 	@Override
-	public List<Municipios> getAll() {
+	public List<CentrosMeteorologicos> getAll() {
 		// TODO Auto-generated method stub
 		return null;
 	}
 
 	@Override
-	public Municipios get(int id) {
+	public CentrosMeteorologicos get(int id) {
 		// TODO Auto-generated method stub
 		return null;
 	}
 
 	@Override
-	public void insert(Municipios i) {
+	public void insert(CentrosMeteorologicos i) {
 		// TODO Auto-generated method stub
 		
 	}
 
 	@Override
-	public void updateDetached(Municipios i) {
+	public void updateDetached(CentrosMeteorologicos i) {
 		// TODO Auto-generated method stub
 		
 	}
@@ -37,7 +37,7 @@ public class MunicipiosDao extends DaoAbstract <Municipios>{
 	}
 
 	@Override
-	public void deleteDetached(Municipios i) {
+	public void deleteDetached(CentrosMeteorologicos i) {
 		// TODO Auto-generated method stub
 		
 	}
@@ -48,5 +48,4 @@ public class MunicipiosDao extends DaoAbstract <Municipios>{
 		
 	}
 
-	
 }

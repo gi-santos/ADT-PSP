@@ -1,31 +1,31 @@
-package modelo.dao;
+package AppTiempo.modelo.dao;
 
 import java.util.List;
 
-import modelo.entity.MedicionesCentroMetId;
+import AppTiempo.modelo.entity.EspaciosNaturales;
 
-public class MedicionesCentroMetIdDao extends DaoAbstract<MedicionesCentroMetId>{
+public class EspaciosNaturalesDao extends DaoAbstract<EspaciosNaturales> {
 
 	@Override
-	public List<MedicionesCentroMetId> getAll() {
+	public List<EspaciosNaturales> getAll() {
 		// TODO Auto-generated method stub
 		return null;
 	}
 
 	@Override
-	public MedicionesCentroMetId get(int id) {
+	public EspaciosNaturales get(int id) {
 		// TODO Auto-generated method stub
 		return null;
 	}
 
 	@Override
-	public void insert(MedicionesCentroMetId i) {
+	public void insert(EspaciosNaturales i) {
 		// TODO Auto-generated method stub
 		
 	}
 
 	@Override
-	public void updateDetached(MedicionesCentroMetId i) {
+	public void updateDetached(EspaciosNaturales i) {
 		// TODO Auto-generated method stub
 		
 	}
@@ -37,7 +37,7 @@ public class MedicionesCentroMetIdDao extends DaoAbstract<MedicionesCentroMetId>
 	}
 
 	@Override
-	public void deleteDetached(MedicionesCentroMetId i) {
+	public void deleteDetached(EspaciosNaturales i) {
 		// TODO Auto-generated method stub
 		
 	}

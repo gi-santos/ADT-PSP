@@ -1,10 +1,7 @@
-package modelo;
+package AppTiempo.modelo;
 
-import modelo.dao.DaoAbstract;
-import modelo.dao.MunicipiosDao;
-import modelo.dao.ProvinciasDao;
-import modelo.exception.DaoFactoryException;
-
+import AppTiempo.modelo.dao.*;
+import AppTiempo.modelo.exception.DaoFactoryException;
 
 public class DaoFactory {
 

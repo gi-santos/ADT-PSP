@@ -1,11 +1,13 @@
-package modelo.dao;
+package AppTiempo.modelo.dao;
 
 import java.util.List;
+
+import AppTiempo.modelo.exception.DaoFactoryException;
 
 public abstract class DaoAbstract <I> {
 
 
-	public abstract List <I> getAll ();
+	public abstract List <I> getAll () throws DaoFactoryException;
 	
 	public abstract I get (int id);
 	

@@ -1,11 +1,9 @@
-package modelo.entity;
+package AppTiempo.modelo.entity;
 
 import java.io.Serializable;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
@@ -13,7 +11,7 @@ import jakarta.persistence.Table;
 
 
 @Entity
-@Table(name = "MUNICIPIOS_ESPACIOS_NAT")
+@Table(name = "municipios_espacios_nat")
 public class MunicipiosEspaciosNat implements Serializable{
 
 	/**
@@ -22,7 +20,6 @@ public class MunicipiosEspaciosNat implements Serializable{
 	private static final long serialVersionUID = -3055285978264001382L;
 	
 	@Id
-	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	@Column(name = "ID_MUNICIPIO")
 	private MunicipiosEspaciosNatId id;
 	
@@ -31,7 +28,7 @@ public class MunicipiosEspaciosNat implements Serializable{
 	private EspaciosNaturales espaciosNaturales;
 	
     @ManyToOne
-    @JoinColumn(name = "ID_MUNICIPIO")
+    @JoinColumn(name = "ID_MUNICIPIO", insertable = false, updatable = false)
 	private Municipios municipios;
 
 	public MunicipiosEspaciosNat() {

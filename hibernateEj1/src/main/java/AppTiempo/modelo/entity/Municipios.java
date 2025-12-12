@@ -1,4 +1,4 @@
-package modelo.entity;
+package AppTiempo.modelo.entity;
 
 import java.io.Serializable;
 import java.util.HashSet;
@@ -17,7 +17,7 @@ import jakarta.persistence.OneToMany;
 import jakarta.persistence.Table;
 
 @Entity
-@Table(name = "MUNICIPIOS")
+@Table(name = "municipios")
 public class Municipios implements Serializable {
 
 	/**

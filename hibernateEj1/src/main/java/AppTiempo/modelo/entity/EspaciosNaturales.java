@@ -1,4 +1,4 @@
-package modelo.entity;
+package AppTiempo.modelo.entity;
 
 import java.io.Serializable;
 import java.util.HashSet;
@@ -8,14 +8,12 @@ import jakarta.persistence.CascadeType;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.FetchType;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.OneToMany;
 import jakarta.persistence.Table;
 
 @Entity
-@Table(name = "ESPACIOS_NATURALES")
+@Table(name = "espacios_naturales")
 public class EspaciosNaturales implements Serializable{
 
 	/**
@@ -24,7 +22,6 @@ public class EspaciosNaturales implements Serializable{
 	private static final long serialVersionUID = -4372709675825665685L;
 
 	@Id
-	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	@Column(name = "ID_ESPACIO")
 	private Integer idEspacio;
 	
@@ -35,7 +32,7 @@ public class EspaciosNaturales implements Serializable{
 	private Double latitud;
 	private Double longitud;
 
-	@OneToMany(mappedBy = "MUNICIPIOS_ESPACIOS_NAT", cascade = CascadeType.ALL, fetch = FetchType.LAZY)
+	@OneToMany(mappedBy = "espaciosNaturales", cascade = CascadeType.ALL, fetch = FetchType.LAZY)
 	private Set<MunicipiosEspaciosNat> municipiosEspaciosNats = new HashSet<>(0);
 
 	public EspaciosNaturales() {

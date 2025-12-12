@@ -1,8 +1,8 @@
-package modelo.dao;
+package AppTiempo.modelo.dao;
 
 import java.util.List;
 
-import modelo.entity.MunicipiosEspaciosNatId;
+import AppTiempo.modelo.entity.MunicipiosEspaciosNatId;
 
 public class MunicipiosEspaciosNatIdDao extends DaoAbstract<MunicipiosEspaciosNatId>{
 

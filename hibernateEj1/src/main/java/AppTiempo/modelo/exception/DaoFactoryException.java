@@ -1,4 +1,4 @@
-package modelo.exception;
+package AppTiempo.modelo.exception;
 
 public class DaoFactoryException extends Exception{
 
