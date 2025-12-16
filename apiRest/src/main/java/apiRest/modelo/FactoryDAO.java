@@ -1,4 +1,4 @@
-package apiRest;
+package apiRest.modelo;
 
 import apiRest.modelo.dao.AbstractDAO;
 import apiRest.modelo.dao.CancionesDAO;
